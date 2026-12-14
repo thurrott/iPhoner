@@ -1,0 +1,13 @@
+# Build outputs (distributed via GitHub Releases)
+iPhoner.exe
+iPhoner.exe.config
+*.pdb
+*.zip
+
+# IDE / OS files
+.vs/
+.vscode/
+bin/
+obj/
+Thumbs.db
+desktop.ini
